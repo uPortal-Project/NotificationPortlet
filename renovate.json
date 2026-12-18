@@ -49,6 +49,12 @@
       "matchPackageNames": ["org.ehcache:ehcache"],
       "allowedVersions": "< 3.12.0",
       "description": "Ehcache 3.12+ requires Java 17. The 3.10.x and 3.11.x lines still support Java 8+ and are safe on the fleet's Java 11 floor."
+    },
+    {
+      "matchPackagePrefixes": ["org.junit.vintage:", "org.junit.jupiter:", "org.junit.platform:"],
+      "matchPackageNames": ["org.junit:junit-bom"],
+      "allowedVersions": "< 6.0",
+      "description": "JUnit 6 (junit-framework) requires Java 17+. This portlet builds on Java 11 and uses the JUnit 5.x vintage engine to run JUnit 4 tests. Stay on the 5.x platform line."
     }
   ]
 }
